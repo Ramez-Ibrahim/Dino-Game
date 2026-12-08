@@ -10,8 +10,8 @@ The player controls the dinosaur character and must navigate it through the game
 
 To play the Dino Game, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/your-username/dino-game.git`
-2. Navigate to the project directory: `cd dino-game`
+1. Clone the repository: `git clone https://github.com/Ramez-Ibrahim/Dino-Game.git`
+2. Navigate to the project directory: `cd Dino-Game`
 3. Open the `index.html` file in your preferred web browser.
 
 ## Game Elements
@@ -42,10 +42,6 @@ The development of this project was based on the following video tutorial: [YouT
 ## Contributing
 
 Contributions to the Dino Game project are welcome! If you have any suggestions, bug reports, or feature requests, please open an issue or submit a pull request.
-
-## License
-
-The Dino Game project is licensed under the [MIT License](LICENSE).
 
 ## Acknowledgments
 
